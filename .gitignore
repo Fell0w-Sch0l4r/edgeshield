@@ -1,4 +1,5 @@
 # prod
+frontend/dist/
 dist/
 
 # dev
@@ -14,6 +15,7 @@ dist/
 # deps
 node_modules/
 .wrangler
+frontend/node_modules/
 
 # env
 .env
